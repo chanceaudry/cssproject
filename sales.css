@@ -1,0 +1,50 @@
+form {
+    max-width: 900px;
+ margin: auto;
+ background-color: aquamarine;
+ padding: 50px;
+ border-radius: 0 0 100px 100px;
+font-weight: bold;
+ box-shadow: 0 15px 18px 0 #140e0e;
+}
+
+body {
+    background-color: greenyellow;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.customer {
+    display: flex;
+    justify-content: space-between;
+align-items: center;
+}
+.product {
+display: flex;
+    justify-content: space-between;
+align-items: center;
+}
+input,select,textarea {
+    padding: 10px;
+    border-radius: 35px;
+    margin: auto;
+    border: solid 1px black;
+}
+legend {
+    text-align: center;
+    padding: 0 5px;
+    border: solid black 1px;
+}
+h1 {
+    text-align: center;
+    padding: auto;
+    border: solid 2px darkolivegreen;
+    max-width: 500px;
+    margin: auto;
+}
+.submit {
+    display: flex;
+    justify-items: space-evenly;
+    gap: 20px;
+}
+.notes {
+    border-radius: 0 0 25px 25px ;
+}

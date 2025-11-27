@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Procurement</title>
+  <link rel="stylesheet" href="procurement.css">
+</head>
+
+<body>
+
+  <div class="hero">
+
+    <!-- heading -->
+    <h1>PROCUREMENT ENTRY FORM</h1>
+
+    <form action="/submit_procurement" method="post">
+
+      <fieldset>
+
+        <legend>SUPPLIER DETAILS</legend> <br>
+
+        <div class="per">
+
+          <!-- supplier name -->
+
+          <div>
+            <label class="per">SUPPLIER NAME:</label>
+            <input type="text" id="item_name" placeholder="SUPPLIER NAME" name="`SUPPLIER NAME" required />
+          </div>
+
+
+          <!-- supplier contact -->
+          <div>
+            <label>SUPPLIER CONTACT:</label><br />
+            <input type="tel" placeholder="e.g +256 7762 48784" name="SUPPLIER CONTACT" required />
+          </div>
+
+        </div> <br> <br>
+
+      </fieldset> <br /><br />
+
+      <fieldset>
+
+        <legend>PRODUCT DETAILS</legend> <br>
+
+        <div class="per">
+
+          <!-- PURCHASE  DATE-->
+          <div>
+            <label>PURCHASE DATE:</label> <br />
+            <input type="date" name="PURCHASE DATE" placeholder="PURCHASE DATE" required /><br /><br />
+          </div>
+
+          <!-- INVOICE -->
+          <div>
+            <label>INVOICE NUMBER:</label><br />
+            <input type="text" step="1" placeholder="INVOICE" name="INVOICE NUMBER" required />
+          </div>
+
+        </div>
+
+        <div class="per">
+
+          <!-- product name -->
+          <div>
+            <label>PRODUCT NAME:</label><br />
+            <input type="text" placeholder="PRODUCT NAME" name="PRODUCT NAME" /><br />
+          </div>
+
+          <!-- product category -->
+          <div>
+            <label>PRODUCT CATEGORY:</label> <br />
+            <select name="CATEGORY" placeholder="PRODUCT CATEGORY" name="CATEGORY">
+              <option value="">SELECT CATEGORY</option>
+              <option value="ELECTRONICS">ELECTRONICS</option>
+              <option value="FURNITURE">FURNITURE</option>
+              <option value="STATIONARY">STATIONARY</option>
+              <option value="GROCERIES">GROCERIES</option>
+              <option value="OTHER">OTHER</option>
+            </select>
+          </div>
+        </div> <br>
+
+
+
+        <div class="per">
+
+          <!-- Quantity -->
+          <div>
+            <label>QUANTITY:</label><br />
+            <input type="number" placeholder="QUANTITY" step="1" name="QUANTITY" />
+          </div>
+
+          <!-- unit price -->
+          <div>
+            <label>UNIT PRICE:</label><br />
+            <input type="number" step="0.01" placeholder="UNIT PRICE" name="UNIT PRICE" />
+
+          </div>
+        </div> <br>
+
+        <div class="tp">
+
+          <!-- total price -->
+          <label>TOTAL PRICE:</label> <br />
+          <input type="number" step="0.01" placeholder="TOTAL PRICE" name="TOTAL PRICE" readonly />
+        </div> <br> <br>
+
+      </fieldset> <br /><br />
+
+      <fieldset>
+        <legend>PAYMENTS DETAILS</legend> <br>
+
+        <div class="pym">
+
+          <!-- Payment method -->
+          <div>
+            <label>PAYMENT METHOD:</label> <br />
+
+            <div class="pm">
+              <div>
+                <input type="radio" name="PAYMENT METHOD" value="CASH" />
+                <label>CASH </label> <br />
+              </div>
+
+              <div>
+                <input type="radio" name="PAYMENT METHOD" value="MOBILE MONEY" />
+                <label>MOBILE MONEY </label> <br />
+              </div>
+
+              <div>
+                <input type="radio" name="PAYMENT METHOD" value="BANK TRANSFER" />
+                <label>BANK TRANSER</label> <br />
+              </div>
+
+              <div>
+                <input type="radio" name="PAYMENT METHOD" value="CREDIT" />
+                <label>CREDIT</label>
+              </div>
+              <br /> <br />
+
+            </div>
+
+          </div>
+
+          <!-- payment status radio buttons-->
+          <div>
+            <label for="">PAYMENT STATUS:</label><br />
+
+
+            <div class="pm">
+              <div>
+                <input type="radio" name="PAYMENT STATUS" value="PAID" />
+                <label>PAID </label> <br />
+              </div>
+
+              <div>
+                <input type="radio" name="PAYMENT STATUS" value="PENDING" />
+                <label>PENDING </label> <br />
+              </div>
+
+
+              <div>
+                <input type="radio" name="PAYMENT STATUS" value="PARTIALLY PAID" />
+                <label>PARTIALLY PAID</label>
+              </div>
+
+            </div>
+          </div>
+      </fieldset> <br /><br />
+
+      <fieldset>
+        <legend>DELIVERY DETAILS</legend> <br>
+
+        <!-- notes and descrition -->
+
+        <label for="">NOTES/DESCRIPTION:</label><br />
+        <textarea id="notes" placeholder="NOTES" name="NOTES/DESCRIPTION" rows="10" cols="80"></textarea>
+
+        <br /><br />
+
+
+        <div class="per">
+
+          <!-- delivery date -->
+          <div>
+            <label for="">DELIVERY DATE:</label><br />
+            <input type="date" name="DELIVERY DATE" required /><br /><br />
+          </div>
+
+          <!-- Receipt -->
+          <div>
+            <label for="">RECEIPT UPLOAD:</label> <br />
+            <input type="file" value="image" name="RECEIPT UPLOAD" accept="image/*" />
+          </div>
+        </div>
+      </fieldset> <br /><br />
+
+      <!-- submit and reset buttons -->
+      <div class="submit">
+        <input type="SUBMIT" value="SUBMIT" class="b" />
+        <input type="RESET" value="RESET" />
+      </div> <br> <br>
+
+    </form>
+
+
+</body>
+
+</html>

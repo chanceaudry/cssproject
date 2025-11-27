@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Entry Form</title>
+    <link rel="stylesheet" href="sales.css">
+</head>
+<body>
+    <h1>SALES ENTRY FORM</h1>
+    <form action="/sales.html" method="post">
+
+        <fieldset>
+            <legend>SALE DETAILS</legend><br>
+        <label>Sale ID / Receipt Number:</label>
+        <input type="text"  name="Sale ID / Receipt Number" placeholder="Receipt ID" readonly><br><br>
+
+        <label>Sale Date & Time:</label>
+        <input type="datetime-local"  name="Sale Date & Time" placeholder="Sale Date & Time"><br><br>
+</fieldset> <br>
+
+<fieldset>
+<legend>CUSTOMER DETAILS</legend>
+<br>
+<div class="customer">
+<div>
+        <label>Customer Name:</label>
+        <input type="text"   name="Customer Name" placeholder="Names"><br><br>
+
+        <label>Customer Phone:</label>
+        <input type="tel"  name="Customer Phone" placeholder="e.g +256 7762 48784"><br><br>
+
+        <label>Customer Email:</label>
+        <input type="email" placeholder="e.g audrijunior30@gmail.com" optional><br><br>
+
+</div>
+<div>
+        <label>Customer Type:</label> <br> <br>
+        <input type="radio" name="Customer Type" value="Walk-in">
+        <label >Walk-in</label> <br> <br>
+        <input type="radio" name="Customer Type" value="Regular">
+        <label >Regular</label> <br> <br>
+        <input type="radio" name="Customer Type " value="Credit Customer">
+        <label >Credit Customer</label>
+    </div>
+    </div>
+    <br>
+
+</fieldset> <br>
+
+<fieldset>
+    <legend>PRODUCT DETAILS</legend> <br>
+    <div class="product">
+<div>
+    <label >Product/Item Name</label>
+    <input type="text"  name="Product/Item Name" placeholder="Item Name"><br><br>
+    
+    <label>Product Category</label>
+    <select name="Product Category">
+        <option value="">Select Category</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Furniture">Furniture</option>
+        <option value="Stationary">Stationary</option>
+        <option value="Groceries">Groceries</option>
+        <option value="Other">Other</option>
+    </select><br><br>
+
+    <label>Quantity Sold</label>
+    <input type="number" name="Quantity Sold" placeholder="Amount of sales" min="100"><br><br>
+
+    <label>Unit Price</label>
+    <input type="number" name="Unit Price" step="0.01" placeholder="Unit Price"><br><br>
+</div>
+
+<div>
+<label>Discount Percentage:</label>
+<input type="number" name="Discount Percentage" placeholder="Percentage" min="0" max="100"><br><br>
+
+<label >Subtotal:</label>
+<input type="number" name="Subtotal" placeholder="Subtotal Amount "><br><br>
+
+<label>Tax/VAT:</label>
+<input type="number" name="Tax/VAT" placeholder="Tax/VAT" readonly><br><br>
+
+<label>Total Amount:</label>
+<input type="number" name="Total Amount" placeholder="eg 1000"><br><br>
+</div>
+</div>
+</fieldset>    <br>
+
+<fieldset>
+    <legend>PAYMENT DETAILS</legend> <br>
+
+<label>Payment Method:</label> <br>
+<input type="radio" name="Payment Method" value="Cash">  
+<label>Cash</label><br>
+
+<input type="radio" name="Payment Method" value="Mobile Money"> 
+<label>Mobile Money</label><br>
+
+<input type="radio" name="Payment Method" value="Card">  
+<label>Card</label><br>
+
+<input type="radio" name="Payment Method" value="Credit">  
+<label>Credit</label><br>
+
+<label>Amount Paid:</label>
+<input type="number" name="Amount Paid" step="100" placeholder="e.g 1000"><br><br>
+
+<label>Balance:</label>
+<input type="number" name="Balance" step="100" placeholder="e.g 1000" readonly><br><br>
+</fieldset>    <br>
+
+<fieldset class="notes"> 
+    <legend>SALES PERSON</legend> <br>
+
+<label>Sales Person:</label>
+<input type="text" name="Sales Person" placeholder="Sales Person"><br><br>
+
+<label >Additional Notes:</label> <br> <br>
+<textarea name="Additional Notes" rows="4" cols="50" placeholder="Enter any additional notes here..."></textarea><br><br>
+</fieldset>    
+<br> <br>
+
+<div class="submit">
+    <input type="submit" value="Submit Sale">
+    <input type="reset" value="Clear Form">
+</div>
+
+
+    </form>
+<br><br><br>
+
+    
+</body>
+</html>
